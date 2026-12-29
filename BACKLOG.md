@@ -43,7 +43,7 @@ The following is implemented **locally**, using fictional people, companies, eve
 
 The prototype, tests, brand, shared instructions and planning documents belong together in the repository. The owner requested that agents commit and push task changes directly to `main`; follow [AGENTS.md](AGENTS.md#commit-and-push), including its safeguards for unrelated work and protected or inaccessible remotes.
 
-**Next:** confirm a clean clone contains the intended app, local agents and fixtures; set up Codex Cloud; run the documented checks without relying on the original machine. Keep local databases, `.env` files, build output, native generated projects and backups untracked.
+**Next:** set up Codex Cloud and repeat the documented checks there. A clean local clone installed and passed the domain and browser suites on 29 December. Keep local databases, `.env` files, build output, native generated projects and backups untracked.
 
 **Done when:** a fresh environment can install, start both apps, exercise the demo, run checks and identify the remote and `main` without access to the original laptop. Record failures and platform limitations.
 
@@ -145,7 +145,7 @@ The app already shows date, venue, solo suitability, host information and upcomi
 - Forecast deadline pressure, not just weekly totals. Defer optional growth above 300 minutes, secure backup above 480, and stop new publication at 600 while completing safety work. Reassess these thresholds from actual evidence.
 - **Accept:** a real pilot log records work and outcomes; an exception can be handed to a named person before the event starts. No promise of round-the-clock monitoring.
 
-## P1 · Preserve and extend attendee visibility
+## P1 Preserve and extend attendee visibility
 
 ### [x] Local configurable list and consent
 
@@ -215,7 +215,7 @@ The project contains one on-demand assistant pattern with separate OpenCode role
 | Native UI | Run iOS and Android simulators when available; web results are not native proof |
 | Visual and accessibility | Review desktop and 320 px, keyboard focus, screen-reader labels, touch targets and relevant axe results |
 
-On 29 December 2026, `npm run check` passed **72 domain tests**, `npm run test:e2e` passed **60 browser/API journeys**, and Expo exported Android, iOS and web bundles on the original machine. Native simulator checks passed on 23 December. The 29 December dependency audit found the high-severity issue above. These observations are not proof about a later change or a fresh environment. Record the current command, date, exit status, failures and untested journeys on each task.
+On 29 December 2026, a clean local clone installed with `npm ci`; `npm run check` passed **72 domain tests** and `npm run test:e2e` passed **60 browser/API journeys** there and on the original machine. A fresh isolated demo showed First Wave's three sharing guests on Next and Expo web. Expo exported Android, iOS and web bundles on the original machine. Native simulator checks passed on 23 December. The 29 December dependency audit found the high-severity issue above. Codex Cloud itself has not been verified. Record fresh commands, exit statuses, failures and untested journeys on each task.
 
 Before a public pilot, independently rehearse simultaneous last-seat requests, cancellation with delivery failure, private invitation revocation, a restored backup, a failed access check and an unavailable safety responder. A human owns release, support, moderation, outreach, money and legal decisions.
 

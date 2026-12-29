@@ -37,13 +37,31 @@ Configure Git and permitted outbound access separately if the agent is expected 
 | Open | What to try |
 | --- | --- |
 | [Discover](http://127.0.0.1:3000/) | Guest web app and destination for shared links. Start as Maya Costa. |
-| [Who’s going](http://127.0.0.1:3000/event/first-wave) | Open First Wave Surf Club on the web or in [Expo](http://127.0.0.1:8081/event/first-wave). Three of four fictional guests share their profiles. |
+| [Who’s going](http://127.0.0.1:3000/event/first-wave) | In a fresh demo, open First Wave Surf Club on the web or in [Expo](http://127.0.0.1:8081/event/first-wave). Three of four fictional guests share their profiles until it ends. |
 | [My plans](http://127.0.0.1:3000/plans) | Upcoming plans, invitations, personal hosting, followed hosts and past events. |
 | [Inbox](http://127.0.0.1:3000/inbox) | Maya starts with a private birthday invitation and a Jazz in the Courtyard update. |
 | [Host studio](http://127.0.0.1:3000/studio) | Starts as Afterglow Social Club. Use the organizer menu to switch clubs. |
 | [Safety review](http://127.0.0.1:3000/admin) | Review fictional reports and see aggregate check-ins from completed public events. |
 
 Switch between **Maya Costa**, **Leo Alves** and **Nia Ramos** in Profile. Web and Expo remember their guest separately. Studio has its own organizer selection. Clients refresh on navigation, on return to the app and every ten seconds. Pull down in Expo to refresh immediately.
+
+### Fresh isolated demo
+
+Seed dates are relative to the day a database is created; an existing database keeps its old dates. To try a fresh demo without changing it, use free ports `3411` and `8184`. From the project root:
+
+```sh
+mkdir -p test-results
+export EVENTPLACE_DATA_DIR="$(mktemp -d "$PWD/test-results/demo-XXXXXX")"
+npm run dev -w @eventplace/web -- --port 3411
+```
+
+In a separate terminal:
+
+```sh
+EXPO_PUBLIC_API_URL=http://127.0.0.1:3411 npm run start -w @eventplace/mobile -- --port 8184
+```
+
+Open `http://127.0.0.1:3411/event/first-wave` or `http://127.0.0.1:8184/event/first-wave`. The temporary database is ignored by Git. Stop only the servers you started.
 
 ## Try the demo
 
@@ -58,7 +76,7 @@ Switch between **Maya Costa**, **Leo Alves** and **Nia Ramos** in Profile. Web a
 
 ### Who’s going
 
-**As a guest:** Open [First Wave Surf Club](http://127.0.0.1:3000/event/first-wave) and tap **Who’s going** to see Inês, Rosa and Theo. Tap a name to open their profile. Choose **I’m going** to join. Once confirmed, read who can see you and turn on **Show me as going** to appear on the list. Switch it off to hide your name and photo while keeping your spot. You can browse eligible lists without sharing.
+**As a guest:** In a fresh demo, open [First Wave Surf Club](http://127.0.0.1:3000/event/first-wave) and tap **Who’s going** to see Inês, Rosa and Theo. Tap a name to open their profile. Choose **I’m going** to join. Once confirmed, read who can see you and turn on **Show me as going** to appear on the list. Switch it off to hide your name and photo while keeping your spot. You can browse eligible lists without sharing.
 
 **As a host:** In [Host studio](http://127.0.0.1:3000/studio), switch the organizer to **First Wave** and open **First Wave Surf Club**. Personal hosts can use **My plans → Hosting** on web or Expo. Under **Guest list**, select **Who’s going**, choose an audience and **Save visibility**. You can also set it under **Who can see guest names?** when creating or editing an event.
 

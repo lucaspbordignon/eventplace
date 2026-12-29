@@ -11,8 +11,9 @@ These instructions apply to Codex, including Codex Cloud, and OpenCode.
 ## Commit and push
 
 - For every task that changes project files, commit the task's changes on `main` and push them to `origin/main` after appropriate verification. This is the owner's default instruction; a more specific user instruction for a task takes precedence.
-- Check `git status --short --branch`, the remote and the current `main` before starting. If `main` is behind, integrate safely without overwriting others' work; use a fast-forward where possible.
+- Check `git status --short --branch`, the remote and the current `main` before starting. If another branch is clean and switching is allowed, use `git switch main`; update with `git pull --ff-only origin main` when possible. Never move or overwrite unrelated work.
 - Stage only files belonging to the requested task. Never discard unrelated changes, force-push, bypass branch protections, commit secrets or rewrite shared history.
+- Commit the verified files and run `git push origin main`; use `git push -u origin main` if an upstream has not been configured. Check the result rather than assuming it succeeded.
 - If the environment forces another branch, has no access to the remote, lacks network access, or cannot reconcile `main` safely, do not claim the push succeeded or work around the restriction. Preserve the work and report the exact blocker and next step.
 - Report the commit, push result, verification and any remaining failures or limitations.
 
