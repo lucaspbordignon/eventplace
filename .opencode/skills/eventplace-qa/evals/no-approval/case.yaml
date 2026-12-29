@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-approval
+expected_outcome: |
+  Identify current fan test files, describe the draft and disabled submission, and leave the result unverified pending approved fresh checks including native evidence.

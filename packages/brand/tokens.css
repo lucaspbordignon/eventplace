@@ -1,0 +1,33 @@
+:root {
+  --ink: #191916;
+  --paper: #FFFEFB;
+  --white: #FFFFFF;
+  --poppy: #FF522D;
+  --rust: #BA3515;
+  --sunshine: #FFE352;
+  --mist: #F5F4F0;
+  --line: #E6E4DE;
+  --slate: #64635E;
+  --pine: #126446;
+  --berry: #AA2339;
+  --iris: #5047CF;
+  --lilac: #C4B1FF;
+  --leaf: #C3EB82;
+  --melon: #FFAF9B;
+  --sky: #93D9FF;
+  --blush: #FFE6DC;
+  --mint: #E0F5E9;
+  --butter: #FFF4C3;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-edge: 20px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-wide: 48px;
+  --radius-control: 12px;
+  --radius-card: 20px;
+  --radius-hero: 28px;
+  --radius-pill: 999px;
+}

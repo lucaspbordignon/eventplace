@@ -1,0 +1,52 @@
+{
+  "name": "eventplace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "overrides": {
+    "@expo/fingerprint": { "minimatch": "11.0.22" },
+    "simple-plist": { "plist": "5.0.1" },
+    "react-native-svg": { "css-select": "7.0.0" },
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.3"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @eventplace/web",
+    "mobile": "npm run start -w @eventplace/mobile",
+    "preview": "npm run web -w @eventplace/mobile",
+    "ios:build": "tsx scripts/ios.ts",
+    "android:build": "tsx scripts/android.ts",
+    "export": "npm run export -w @eventplace/mobile",
+    "demo:reset": "tsx scripts/reset.ts",
+    "build": "npm run build -w @eventplace/web",
+    "start": "npm run start -w @eventplace/web",
+    "assets": "tsx scripts/brand.ts",
+    "photos": "tsx scripts/photos.ts",
+    "typecheck": "tsc -p tsconfig.json && npm run typecheck --workspaces --if-present",
+    "lint": "eslint apps packages scripts tests playwright.config.ts --max-warnings=0",
+    "test": "tsx --test tests/*.test.ts",
+    "pretest:e2e": "npm run build",
+    "test:e2e": "playwright test",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.0",
+    "@types/react": "~19.3.0",
+    "@types/react-dom": "~19.3.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^10.0.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "sharp": "^0.35.6",
+    "tsx": "^4.20.6",
+    "typescript": "~6.0.3"
+  }
+}

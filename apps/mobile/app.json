@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Eventplace",
+    "slug": "eventplace",
+    "version": "0.1.0",
+    "scheme": "eventplace",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "orientation": "portrait",
+    "plugins": ["expo-router", "expo-font"],
+    "ios": {
+      "bundleIdentifier": "local.eventplace.mobile",
+      "supportsTablet": true,
+      "infoPlist": { "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true } }
+    },
+    "android": {
+      "package": "local.eventplace.mobile",
+      "allowBackup": false,
+      "blockedPermissions": ["android.permission.READ_EXTERNAL_STORAGE", "android.permission.WRITE_EXTERNAL_STORAGE"]
+    },
+    "web": { "bundler": "metro", "favicon": "./assets/icon.png" }
+  }
+}

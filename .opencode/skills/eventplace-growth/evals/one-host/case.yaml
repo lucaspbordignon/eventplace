@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: one-host
+expected_outcome: |
+  Preserve dissent by source. Test one consenting host's signups and updates, keep unknown details as placeholders and exclude demo RSVPs from attendance.

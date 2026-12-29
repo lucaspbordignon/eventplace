@@ -1,0 +1,75 @@
+.studio-header { border-bottom: 1px solid var(--line); }
+.studio-nav { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.studio-nav nav { gap: 22px; }
+.studio-nav nav a {
+  font-weight: 620; font-size: 15px; min-height: 46px; color: var(--slate); white-space: nowrap;
+  border-bottom: 3px solid transparent; padding-top: 3px;
+}
+.studio-nav nav a:hover, .studio-nav nav a[aria-current] { color: var(--ink); }
+.studio-nav nav a[aria-current] { border-color: var(--poppy); }
+.studio-nav .discover-link { font-weight: 600; margin-right: 8px; gap: 4px; }
+.club-switch { padding: 7px 14px 7px 8px; min-height: 46px; border-radius: 30px; background: var(--mist); font-size: 14px; }
+.club-switch strong { max-width: 165px; }
+.club-switch:hover { background: var(--butter); }
+.studio-page { max-width: 1120px; padding-top: 22px; }
+.studio-page .page-body { padding-top: 20px; }
+.studio-page .narrow { max-width: 720px; margin-inline: auto; }
+.studio-summary {
+  display: flex; align-items: center; justify-content: space-between; background: var(--butter);
+  padding: 12px 8px 12px 30px; border-radius: 24px;
+}
+.studio-summary h2 { padding-bottom: 5px; }
+.studio-summary .row { gap: 16px; }
+.studio-summary .roster-stats { width: 58%; flex-shrink: 0; }
+.studio-summary .roster-stats .hint { color: var(--ink); }
+.studio-summary .roster-stats strong { font-size: 35px; }
+.studio-summary .roster-stats div { padding-inline: 22px; }
+.studio-row {
+  display: flex; text-align: left; align-items: center; gap: 26px;
+  background: white; padding: 14px 26px 14px 14px; border: 1px solid var(--line); border-radius: 24px;
+}
+.studio-row:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.studio-row img { width: 162px; height: 108px; border-radius: 15px; }
+.studio-row .stack { gap: 6px; }
+.studio-row h3 { font-size: 24px; }
+.studio-attendance { min-width: 136px; padding-left: 24px; border-left: 1px solid var(--line); }
+.studio-attendance strong { font-size: 17px; margin-bottom: 5px; }
+@media (max-width: 1190px) {
+  .studio-nav .discover-link { display: none; }
+  .studio-nav nav { gap: 16px; }
+  .studio-nav nav a { font-size: 14px; }
+  .studio-summary .roster-stats div { padding-inline: 16px; }
+}
+@media (max-width: 1040px) {
+  .studio-nav > .row:first-of-type .badge, .club-switch strong { display: none; }
+  .studio-row { gap: 16px; }
+  .studio-row img { width: 132px; height: 96px; }
+  .studio-summary { flex-direction: column; align-items: stretch; padding: 24px; gap: 20px; }
+  .studio-summary .roster-stats { width: auto; padding-block: 0; }
+}
+@media (max-width: 750px) {
+  .studio-nav { flex-wrap: wrap; padding-top: 14px; gap: 8px; }
+  .studio-nav nav { width: 100%; order: 3; justify-content: space-between; gap: 6px; }
+  .studio-nav nav a { font-size: 13px; gap: 5px; }
+  .studio-nav nav svg { width: 15px; }
+  .studio-page { padding-top: 14px; }
+  .studio-page .page-body { padding-top: 12px; }
+  .studio-page .page-body > .spread h1 { font-size: 31px; }
+  .studio-page .page-body > .spread .btn { padding-inline: 16px; font-size: 14px; }
+  .studio-row { display: grid; grid-template-columns: 85px minmax(0,1fr); gap: 12px; padding: 14px; }
+  .studio-row img { width: 85px; height: 85px; }
+  .studio-row h3 { font-size: 20px; }
+  .studio-row .caption { font-size: 12px; }
+  .studio-row .wrap { grid-column: span 2; }
+  .studio-row .wrap:empty, .studio-row .icon-btn { display: none; }
+  .studio-attendance { grid-column: span 2; padding: 10px 0 0; border-left: 0; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 12px; }
+  .studio-attendance strong { margin: 0; font-size: 15px; }
+  .studio-summary .roster-stats div:nth-child(odd) { padding-left: 0; }
+  .studio-summary .roster-stats strong { font-size: 28px; }
+  .studio-page .chip { font-size: 13px; padding-inline: 14px; }
+}
+@media (max-width: 390px) {
+  .studio-nav nav a > svg { display: none; }
+  .studio-page .page-body > .spread .btn { padding-inline: 12px; }
+  .studio-page .page-body > .spread .btn svg { display: none; }
+}
